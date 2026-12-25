@@ -6,8 +6,11 @@
 ![C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Win64%20%7C%20DX12-2C2C2C)
 ![Course](https://img.shields.io/badge/Computer%20Graphics-Final%20Project-C0392B)
+[![Release](https://img.shields.io/badge/Release-v1.0%20%C2%B7%20Win64-2EA043?logo=github&logoColor=white)](https://github.com/wxr1518/SDUCG_2026_FinalProject_WREX/releases/tag/v1.0)
 
 《狂怒》是计算机图形学课程的大作业：用 Unreal Engine 5.8 和 C++ 做的单人 FPS，舞台是一座建在月球上的基地。玩法向 DOOM、英雄萨姆那一类快节奏射击靠拢——不铺剧情、单线推进，把大部分时间花在画面上。除了角色和枪械动画用的是现成素材，程序化天空、月面材质、四倍地形、火箭模型提取和战斗特效都是本项目自己做的。
+
+> **下载试玩**：[狂怒 v1.0 · Win64 Shipping（约 663 MB）](https://github.com/wxr1518/SDUCG_2026_FinalProject_WREX/releases/tag/v1.0) —— 解压后双击 `newmoon.exe` 即可运行，无需安装 Unreal Engine。
 
 | 实机截图 | |
 |---|---|
@@ -160,7 +163,7 @@ newmoon/
 
 本仓库是**打包发布仓库**：只放项目说明与实机截图，源码、Content 资产和打包产物都不进 git。
 
-- **可玩版本**：`狂怒_Win64_Shipping.zip`（约 663 MB，解压后得到 `狂怒_Win64_Shipping/`）挂在 [Releases](../../releases) 页，解压后双击 `newmoon.exe` 直接运行，无需安装 Unreal Engine。
+- **可玩版本**：`狂怒_Win64_Shipping.zip`（约 663 MB，解压后得到 `狂怒_Win64_Shipping/`）挂在 [Releases](https://github.com/wxr1518/SDUCG_2026_FinalProject_WREX/releases/tag/v1.0) 页，解压后双击 `newmoon.exe` 直接运行，无需安装 Unreal Engine。
 - **打包产物不进 git**：`Engine/`、`newmoon/`、`newmoon.exe`、`Manifest_*.txt` 合计 663 MiB，已由 `.gitignore` 排除。其中 `newmoon-Windows.ucas`（580 MiB）和 `newmoon-Win64-Shipping.exe`（161 MiB）超过 GitHub 单文件 100 MB 的硬限制，直接提交会被服务端 hook 拒收。
 - **源码另行存放**：源码工程跟踪约 3.7 GB 素材（`Content/lunar/maps/lunar.umap` 单个约 220 MB），`Content/Fab/` 与 `Content/enemy/`（约 300 MB）也没入库，不适合放在本仓库。
 
