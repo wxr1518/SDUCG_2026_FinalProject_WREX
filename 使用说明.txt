@@ -1,0 +1,27 @@
+﻿《狂怒》Win64 Shipping 打包版
+================================
+
+启动方式
+  双击本目录下的 newmoon.exe（外层 small 启动器会自动拉起 newmoon\Binaries\Win64
+ewmoon-Win64-Shipping.exe）。
+
+运行要求
+  · Windows 10 / 11 64 位，支持 DirectX 12（SM6）的独立显卡。
+  · 本包只烘焙了 DX12 SM6 着色器，不再包含 D3D11 SM5；显卡驱动请更新到较新版本。
+  · 不需要安装 Unreal Engine、.NET 或 Visual C++ 运行库（如提示缺少 VC 运行库，可自行安装 vc_redist.x64）。
+
+操作键位
+  W A S D 移动    鼠标左键 开火 / 坦克机枪    鼠标右键 瞄准 / 坦克主炮
+  R 换弹           1 单枪   2 双枪   3 六管 AK（剧情解锁后可用）
+  F 互动 / 解锁六管 / 上坦克     E 离开坦克
+  空格 跳跃        Esc 暂停（主菜单：开始游戏 / 退出）
+
+内容
+  · 主菜单、单线主线任务（集装箱 1 → 集装箱 3 → 兵营坦克 → 火箭发射台守 180 秒）、4 个存档点、死亡后「上个存档点 / 返回主菜单」。
+  · 注意：存档保存在进程内存中，退出游戏后清空。
+
+目录说明
+  newmoon\Content\Paks\   游戏与引擎的 IoStore 资产包（加密压紧，Oodle Kraken）
+  newmoon\Binaries\Win64\  Shipping 主程序与运行所需 DLL
+  Engine\                  引擎运行所需少量第三方 DLL 与配置
+  Manifest_*.txt            本次打包的文件清单

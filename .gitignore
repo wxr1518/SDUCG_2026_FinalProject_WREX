@@ -1,0 +1,10 @@
+# Unreal Engine 打包产物（约 663 MiB）不进版本库：可玩包见 GitHub Releases
+/Engine/
+/newmoon/
+/newmoon.exe
+/Manifest_*.txt
+
+# UE 打包中间产物
+*.pak
+*.ucas
+*.utoc
